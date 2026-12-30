@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ee">
+  <title>DigitalCrate Studio — Make music from your record collection</title>
+  <meta name="description" content="Try a mix in your browser. With DigitalCrate, a free app for Macs with Apple silicon, you can turn the music you own into samples, tracks and DJ sets.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="assets/waveforms.js"></script>
+  <script defer src="player.js"></script>
+</head>
+<body id="top">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" fill="none" stroke-width="2.15"/></symbol></svg>
+<header class="wrap">
+  <a class="brand" href="#top"><img width="44" height="39" src="assets/mark.svg" alt="">DigitalCrate Studio</a>
+  <nav aria-label="Main">
+    <a href="#guides">Guides</a>
+    <a href="https://github.com/DigitalCrateStudio/DigitalCrate">GitHub <svg class="arrow" aria-hidden="true"><use href="#out"/></svg></a>
+    <a class="pill" href="https://digitalcratestudio.github.io/DigitalCrate/start.html">Get DigitalCrate <svg class="arrow" aria-hidden="true"><use href="#out"/></svg></a>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="hero" aria-labelledby="headline">
+    <div class="copy">
+      <h1 id="headline">Make music<br>from the records<br><em>you love.</em></h1>
+      <p>Take the drums from one song, the keys from another and a voice from a third. Bring them together in DigitalCrate.</p>
+      <div class="links">
+        <a class="pill try" href="https://digitalcratestudio.github.io/DigitalCrate/#remix">Try the mixer <svg class="arrow" aria-hidden="true"><use href="#out"/></svg></a>
+        <a class="text" href="https://digitalcratestudio.github.io/DigitalCrate/">Explore DigitalCrate <svg class="arrow" aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+      <p class="requirements">Free for Macs with Apple silicon. Try the mixer in your browser.</p>
+    </div>
+    <section class="player" data-side="a" aria-label="Two mixes from the same four songs">
+      <div class="stage">
+        <button class="art" type="button" aria-label="Play Lift" hidden>
+          <span class="record" aria-hidden="true"><span class="label"><span class="stamp">A</span></span></span>
+          <span class="sleeve"><img src="assets/lift.svg" width="600" height="600" alt=""><img src="assets/bloom.svg" width="600" height="600" alt=""></span>
+        </button>
+        <noscript><img width="340" height="340" src="assets/lift.svg" alt="Lift record cover"></noscript>
+      </div>
+      <div class="transport" hidden>
+        <button class="play" type="button" aria-label="Play Lift">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path class="start" d="M6 3.5 21 12 6 20.5Z"/><path class="pause" d="M5 4H10V20H5ZM14 4H19V20H14Z"/></svg>
+        </button>
+        <div class="track" aria-live="polite"><b>Lift</b><small>Side A</small></div>
+        <label class="seek">
+          <svg aria-hidden="true" viewBox="0 0 368 44" preserveAspectRatio="none"><defs><clipPath id="played"><rect width="0" height="44"/></clipPath></defs><path id="wave"/><use href="#wave" clip-path="url(#played)"/></svg>
+          <input type="range" aria-label="Playback position" min="0" max="37.5" value="0" step="0.1">
+        </label>
+        <span id="clock">0:38</span>
+        <button class="flip" type="button" aria-label="Flip to side B, Bloom">
+          <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20 10a8.5 8.5 0 0 0-15-3L2 11m0-7v7h7M4 14a8.5 8.5 0 0 0 15 3l3-4m0 7v-7h-7"/></svg>
+          Flip<span> record</span>
+        </button>
+      </div>
+      <div class="notice" role="status"></div>
+      <audio preload="none" src="assets/lift.mp3" controls></audio>
+      <noscript><a href="assets/bloom.mp3">Play side B, Bloom</a></noscript>
+    </section>
+  </section>
+  <section id="guides" aria-labelledby="guide-title">
+    <div class="guide-heading">
+      <h2 id="guide-title">Inside DigitalCrate</h2>
+      <a class="text" href="https://digitalcratestudio.github.io/DigitalCrate/features.html">All features <svg class="arrow" aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+    <div class="guides">
+      <a href="https://digitalcratestudio.github.io/DigitalCrate/library.html">
+        <svg class="figure" viewBox="0 0 80 80" aria-hidden="true">
+          <path d="M39 3a37 37 0 0 0 0 74Z" fill="#ff5626"/><path d="M45 3v74M52 8v64M59 16v48M66 24v32M73 33v14" stroke="currentColor" stroke-width="4"/>
+          <path d="M39 25a15 15 0 0 0 0 30Z" fill="currentColor"/><circle cx="38" cy="40" r="3" fill="#f8f6ee"/>
+        </svg>
+        <div><h3>Find a sample <svg class="arrow" aria-hidden="true"><use href="#out"/></svg></h3><p>Search your collection for a sound, a mood or a line someone sang.</p></div>
+      </a>
+      <a href="https://digitalcratestudio.github.io/DigitalCrate/studio.html">
+        <svg class="figure" viewBox="0 0 80 80" aria-hidden="true">
+          <path d="M3 6h50v14H3zM26 42h51v14H26z" fill="#7671e4"/>
+          <path d="M3 24h18v14H3zM25 24h51v14H25zM3 42h19v14H3zM3 60h36v14H3zM43 60h18v14H43zM57 6h20v14H57z" fill="currentColor"/>
+        </svg>
+        <div><h3>Build a track <svg class="arrow" aria-hidden="true"><use href="#out"/></svg></h3><p>Layer parts from different records in the same key and tempo.</p></div>
+      </a>
+      <a href="https://digitalcratestudio.github.io/DigitalCrate/mixtape.html">
+        <svg class="figure" viewBox="0 0 80 80" aria-hidden="true">
+          <circle cx="28" cy="40" r="26" fill="#239a78"/><circle cx="52" cy="40" r="26" fill="currentColor"/>
+          <path d="M40 17a26 26 0 0 1 0 46 26 26 0 0 1 0-46" fill="#f8f6ee"/>
+          <circle cx="53" cy="40" r="4" fill="#f8f6ee"/><circle cx="27" cy="40" r="4" fill="currentColor"/>
+        </svg>
+        <div><h3>Mix a set <svg class="arrow" aria-hidden="true"><use href="#out"/></svg></h3><p>Move from one song to the next, swapping one part at a time.</p></div>
+      </a>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <div class="footline"><a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="30" height="27">DigitalCrate Studio</a><a href="https://github.com/DigitalCrateStudio/DigitalCrate/releases">Releases ↗</a><a href="https://github.com/DigitalCrateStudio/DigitalCrate/issues">Feedback ↗</a></div>
+  <details><summary>Music credits and licenses</summary>
+    <p>For both mixes, Lift and Bloom, we sampled and remixed these four recordings with DigitalCrate and additional editing.</p>
+    <ul>
+      <li>Keys · <a href="https://freemusicarchive.org/music/Michett/Palettes/Michett-Wet">Wet</a> by Michett · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+      <li>Drums · <a href="https://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_32_Naked_Street">Naked Street</a> by Cosmic Analog Ensemble · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+      <li>Bass · <a href="https://ccmixter.org/files/admiralbob77/57345">Hope is a Dangerous Thing</a> by Admiral Bob · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>
+      <li>Voice · <a href="https://ccmixter.org/files/lisadb/56847">Traveling Lights</a> by DeBenedictis (lisadb) · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>
+    </ul>
+    <a href="assets/OFL-hankengrotesk.txt">Hanken Grotesk font license</a>
+  </details>
+</footer>
+</body>
+</html>

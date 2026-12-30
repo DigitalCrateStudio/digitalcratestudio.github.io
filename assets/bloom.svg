@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<title>Bloom · DigitalCrate Studio</title>
+<defs>
+<filter id="grain" x="0" y="0" width="100%" height="100%">
+ <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" stitchTiles="stitch"/>
+ <feColorMatrix type="saturate" values="0"/>
+</filter>
+</defs>
+<rect width="600" height="600" fill="#b8a5ff"/>
+<g fill="#171712" font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
+ <text x="26" y="139" font-weight="bold" font-size="126" letter-spacing="-9">Bloom</text>
+ <g text-anchor="end" font-weight="bold" font-size="17"><text x="565" y="51">DigitalCrate</text><text x="565" y="69">Studio</text></g>
+ <path d="M489 93 H565" stroke="#171712" stroke-width="2"/>
+ <text x="565" y="119" font-family="monospace" font-size="14" text-anchor="end" letter-spacing="1">DCS–001</text>
+ <ellipse rx="45" ry="116" cx="300" cy="239" transform="rotate(0 300 341)" fill="#19182a"/><ellipse rx="45" ry="116" cx="300" cy="239" transform="rotate(30 300 341)" fill="#19182a"/><ellipse rx="45" ry="116" cx="300" cy="239" transform="rotate(60 300 341)" fill="#19182a"/><ellipse rx="45" ry="116" cx="300" cy="239" transform="rotate(90 300 341)" fill="#19182a"/><ellipse rx="45" ry="116" cx="300" cy="239" transform="rotate(120 300 341)" fill="#19182a"/><ellipse rx="45" ry="116" cx="300" cy="239" transform="rotate(150 300 341)" fill="#19182a"/><ellipse rx="45" ry="116" cx="300" cy="239" transform="rotate(180 300 341)" fill="#19182a"/><ellipse rx="45" ry="116" cx="300" cy="239" transform="rotate(210 300 341)" fill="#19182a"/><ellipse rx="45" ry="116" cx="300" cy="239" transform="rotate(240 300 341)" fill="#19182a"/><ellipse rx="45" ry="116" cx="300" cy="239" transform="rotate(270 300 341)" fill="#19182a"/><ellipse rx="45" ry="116" cx="300" cy="239" transform="rotate(300 300 341)" fill="#19182a"/><ellipse rx="45" ry="116" cx="300" cy="239" transform="rotate(330 300 341)" fill="#19182a"/><circle cx="300" cy="341" r="81" fill="#fee996"/><circle cx="300" cy="341" r="21" fill="#19182a"/><rect y="523" width="600" height="77" fill="#19182a"/>
+</g>
+<rect width="600" height="600" filter="url(#grain)" opacity=".235" style="mix-blend-mode:overlay"/>
+<rect width="600" height="600" filter="url(#grain)" opacity=".088" style="mix-blend-mode:multiply"/>
+<g font-family="Helvetica Neue,Helvetica,Arial,sans-serif" fill="#fff6dd">
+<text x="32" y="569" font-weight="bold" font-size="16" letter-spacing="1.6">SIDE B</text>
+<text x="563" y="569" font-size="15" font-weight="bold" text-anchor="end" letter-spacing="1.3">STEREO</text>
+<g transform="translate(286 551)" fill="none" stroke="#fff6dd" stroke-width="2"><circle cx="10" cy="10" r="9"/><circle cx="19" cy="10" r="9"/></g>
+</g>
+</svg>
